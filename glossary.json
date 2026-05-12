@@ -1,0 +1,10 @@
+{
+    "_comment": "ClipAI Reframer — Translation Glossary",
+    "_usage": "Add entries as 'wrong text': 'correct text' to fix common translation errors.",
+    "_note": "These corrections are applied AFTER translation by any engine (Whisper, Ollama, Google).",
+    "_example": "If Whisper produces 'Z/X' instead of 'Zechs', add: \"Z/X\": \"Zechs\"",
+
+    "Z/X": "Zechs",
+    "z/x": "Zechs",
+    "Sechs": "Zechs"
+}
